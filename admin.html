@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sarang Games | Admin Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="login-screen" id="loginScreen">
+  <form class="login-card" id="loginForm"><div class="brand"><span class="brand-mark">S</span>SARANG<span class="gold">GAMES</span></div><div class="eyebrow">CONTENT MANAGEMENT</div><h1>STUDIO ACCESS</h1><p>Sign in to manage your website's game catalogue.</p><label>USERNAME<input id="username" autocomplete="username" required value="admin"></label><label>PASSWORD<input id="password" type="password" autocomplete="current-password" required placeholder="Enter password"></label><button class="primary" type="submit">ENTER DASHBOARD ↗</button><small id="loginError">Demo login: admin / Sarang@123</small><a class="back-link" href="index.html">← Back to website</a></form>
+</div>
+<div class="dashboard hidden" id="dashboard">
+  <aside class="sidebar"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SARANG<span class="gold">GAMES</span></span></a><div class="side-label">WORKSPACE</div><button class="side-link active">▦ &nbsp; Overview</button><button class="side-link" id="gamesNav">◈ &nbsp; Manage Games</button><a class="side-link" href="index.html">↗ &nbsp; View Website</a><div class="sidebar-bottom"><button id="logoutBtn" class="side-link">⇥ &nbsp; Log out</button><small>LOCAL DEMO DASHBOARD</small></div></aside>
+  <main class="main-panel"><header class="dash-header"><div><div class="eyebrow">SARANG GAMES / ADMIN</div><h1>STUDIO OVERVIEW</h1></div><span class="admin-chip">● ADMIN SESSION</span></header>
+    <section class="stats"><article><small>TOTAL GAMES</small><strong id="totalGames">0</strong><span>In your catalogue</span></article><article><small>FEATURED PROJECTS</small><strong id="featuredGames">0</strong><span>Visible on homepage</span></article><article><small>STORAGE</small><strong>LOCAL</strong><span>Browser localStorage</span></article></section>
+    <section class="manager" id="manager"><div class="manager-heading"><div><div class="eyebrow">CONTENT LIBRARY</div><h2>MANAGE GAMES</h2></div><button class="primary" id="addGameBtn">＋ ADD NEW GAME</button></div>
+      <div class="editor hidden" id="editor"><h3 id="editorTitle">ADD GAME</h3><form id="gameForm"><input type="hidden" id="gameId"><div class="form-grid"><label>GAME TITLE<input id="gameTitle" required maxlength="45" placeholder="e.g. Shadow District"></label><label>GENRE<input id="gameGenre" required placeholder="ACTION • ADVENTURE"></label><label>IMAGE URL<input id="gameImage" type="url" required placeholder="https://..."></label><label>PLATFORMS<input id="gamePlatform" placeholder="PC • CONSOLE"></label><label>STATUS<input id="gameStatus" placeholder="COMING SOON"></label><label class="wide">DESCRIPTION<textarea id="gameDescription" required rows="3" maxlength="400" placeholder="Describe your game..."></textarea></label></div><div class="form-actions"><button class="primary" type="submit">SAVE GAME</button><button class="secondary" type="button" id="cancelEdit">CANCEL</button></div></form></div>
+      <div class="table-wrap"><table><thead><tr><th>GAME</th><th>GENRE</th><th>STATUS</th><th>ACTIONS</th></tr></thead><tbody id="gameRows"></tbody></table></div>
+      <p class="notice">Important: This demo dashboard saves changes in this browser only. It is not a secure online admin system and does not sync across devices.</p>
+    </section>
+  </main>
+</div>
+<script src="admin.js"></script>
+</body></html>
