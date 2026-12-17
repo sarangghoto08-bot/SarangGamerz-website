@@ -1,75 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sarang Games — premium gaming studio and community.">
-  <title>Sarang Games | Enter Another World</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="noise"></div>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="Sarang Games home"><span class="brand-mark">S</span><span>SARANG<span class="gold">GAMES</span></span></a>
-    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
-    <nav id="mainNav">
-      <a href="#home">HOME</a><a href="#games">GAMES</a><a href="#trailers">TRAILERS</a><a href="#studio">STUDIO</a>
-    </nav>
-    <a class="nav-cta" href="admin.html">STUDIO LOGIN ↗</a>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-bg"></div><div class="hero-grid"></div>
-      <div class="hero-content reveal">
-        <div class="eyebrow"><span class="pulse"></span> INDEPENDENT GAMING UNIVERSE</div>
-        <h1>PLAY BEYOND<br><em>LIMITS.</em></h1>
-        <p class="hero-copy">Enter a world built for players. Discover bold experiences, cinematic stories and the next generation of gaming.</p>
-        <div class="hero-actions"><a class="button button-gold" href="#games">EXPLORE GAMES <span>↗</span></a><a class="text-link" href="#trailers">WATCH TRAILERS <span>▶</span></a></div>
-        <div class="hero-meta"><span>01 / 03</span><span class="meta-line"></span><span>THE NEXT LEVEL STARTS HERE</span></div>
-      </div>
-      <div class="hero-orb" aria-hidden="true"><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb-core">SG</div></div>
-      <div class="vertical-note">SARANG GAMES — EST. 2026</div>
-      <a class="scroll-cue" href="#games">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
-
-    <section class="section games-section" id="games">
-      <div class="section-heading reveal"><div><div class="eyebrow">SELECT YOUR WORLD</div><h2>FEATURED <em>GAMES</em></h2></div><p>Explore the worlds. Choose your story.<br>New experiences are on the horizon.</p></div>
-      <div class="game-grid" id="gameGrid"></div>
-    </section>
-
-    <section class="trailer-section" id="trailers">
-      <div class="section-heading reveal"><div><div class="eyebrow">A CLOSER LOOK</div><h2>WATCH THE <em>TRAILERS</em></h2></div><p>Get a glimpse of the action<br>before you enter the game.</p></div>
-      <div class="trailer-layout reveal">
-        <div class="video-frame" id="trailerFrame">
-          <div class="video-placeholder"><div class="play-button">▶</div><span>TRAILER PREVIEW</span><small>Choose a trailer to watch</small></div>
-        </div>
-        <div class="trailer-list" id="trailerList"></div>
-      </div>
-      <p class="fine-print">Trailer videos are demo embeds. Replace their YouTube IDs with videos you own or have permission to embed.</p>
-    </section>
-
-    <section class="studio-section" id="studio">
-      <div class="studio-card reveal">
-        <div class="studio-copy"><div class="eyebrow">THE STUDIO</div><h2>MADE FOR<br><em>THE BOLD.</em></h2><p>Sarang Games is an independent gaming brand focused on creativity, community and unforgettable play. This is our digital home — a place to showcase projects and connect with players.</p><a class="button button-outline" href="https://www.youtube.com/@SarangGamer.official" target="_blank" rel="noopener">VISIT OUR YOUTUBE ↗</a></div>
-        <div class="studio-visual"><div class="studio-ring"></div><div class="studio-monogram">SG<span>®</span></div><div class="studio-caption">CREATE. PLAY. REPEAT.</div></div>
-      </div>
-    </section>
-  </main>
-
-  <footer><a class="brand" href="#home"><span class="brand-mark">S</span><span>SARANG<span class="gold">GAMES</span></span></a><p>© <span id="year"></span> SARANG GAMES. AN ORIGINAL GAMING BRAND.</p><a href="#home">BACK TO TOP ↑</a></footer>
-
-  <div class="modal" id="gameModal" aria-hidden="true">
-    <div class="modal-backdrop" data-close="true"></div>
-    <article class="game-detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
-      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
-      <div class="detail-art" id="detailArt"></div>
-      <div class="detail-content"><div class="eyebrow" id="detailGenre">GAME PROFILE</div><h2 id="detailTitle">GAME TITLE</h2><p id="detailDescription"></p><div class="detail-stats" id="detailStats"></div><a class="button button-gold" id="detailAction" href="#trailers">WATCH TRAILER ↗</a></div>
-    </article>
-  </div>
-  <script src="app.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Sarang Games — independent gaming, stories and digital worlds."><title>SARANG GAMES — Home</title><link rel="stylesheet" href="assets/style.css"></head>
+<body><div id="site-header"></div>
+<main>
+<section class="hero"><div class="hero-content"><p class="eyebrow">INDEPENDENT GAMING STUDIO</p><h1>ENTER THE<br><span>NEXT LEVEL.</span></h1><p class="lead">Discover games, stories, updates and the worlds we're building.</p><div class="actions"><a class="btn primary" href="games.html">EXPLORE GAMES</a><a class="btn ghost" href="about.html">OUR STUDIO</a></div></div><div class="hero-mark">SG<span>®</span></div><div class="hero-bottom"><span>PLAY · CREATE · DISCOVER</span><span>EST. 2026</span></div></section>
+<section class="section"><div class="section-head"><div><p class="eyebrow">WHAT'S HAPPENING</p><h2>Latest from the studio</h2></div><a class="text-link" href="news.html">ALL NEWS ↗</a></div><div class="cards three"><article class="feature-card"><div class="card-art art-one">01</div><div class="card-copy"><p class="eyebrow">FEATURED PROJECT</p><h3>Worlds in progress</h3><p>Follow our latest game concepts, experiments and development updates.</p><a href="games.html" class="text-link">VIEW PROJECTS ↗</a></div></article><article class="feature-card"><div class="card-art art-two">02</div><div class="card-copy"><p class="eyebrow">COMMUNITY</p><h3>Play together</h3><p>Join the community, share your ideas and follow our gaming content.</p><a href="community.html" class="text-link">JOIN COMMUNITY ↗</a></div></article><article class="feature-card"><div class="card-art art-three">03</div><div class="card-copy"><p class="eyebrow">VIDEO</p><h3>Watch the action</h3><p>Catch gameplay, livestreams and videos from Sarang Gamer.</p><a href="videos.html" class="text-link">WATCH VIDEOS ↗</a></div></article></div></section>
+<section class="band"><p class="eyebrow">THE SARANG GAMES EXPERIENCE</p><h2>Built for players.<br><span>Made for adventure.</span></h2><a class="btn primary" href="contact.html">GET IN TOUCH</a></section>
+</main><div id="site-footer"></div><script src="assets/app.js"></script></body></html>
